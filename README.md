@@ -43,10 +43,9 @@ This project was developed as part of my journey in learning Python programming 
 
 campus-lost-and-found-system/
 │
-├── README.md
+├── .gitignore
 ├── Main.py
-├── screenshots
-└── .gitignore
+└── README.md
 
 ▶️ How to Run the Project
 
