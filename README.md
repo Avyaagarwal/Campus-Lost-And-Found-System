@@ -1,10 +1,13 @@
+<p align="center">
+<img width="672" height="378" alt="1798622690201" src="https://github.com/user-attachments/assets/09c0d86a-d050-4e6f-9e0e-e9ba42425e7b" />
+</p>
 🎓 Campus Lost and Found Management System
 
 A Python-based project designed to simplify the process of reporting, searching, and managing lost and found items within a college campus.
 
-"Python" (https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)
-"Project" (https://img.shields.io/badge/Project-Academic-green?style=for-the-badge)
-"Status" (https://img.shields.io/badge/Status-Completed-orange?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Project](https://img.shields.io/badge/Project-Academic-2ea44f?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-orange?style=for-the-badge)
 
 📌 About the Project
 
@@ -47,15 +50,15 @@ campus-lost-and-found-system/
 
 ▶️ How to Run the Project
 
-1. Clone the repository
+1. Clone the repository:
 
 git clone https://github.com/Avyaagarwal/Campus-Lost-And-Found-System.git
 
-2. Open the project folder
+2. Open the project folder:
 
 cd campus-lost-and-found-system
 
-3. Run the Python program
+3. Run the Python program:
 
 python main.py
 
@@ -79,6 +82,7 @@ The application provides the following options:
 8. Exit
 
 ==============================================
+
 Enter your choice:
 
 Through this project, I practised:
@@ -107,8 +111,8 @@ Avya Agarwal
 B.Tech CSE (AI & ML) Student
 Bennett University
 
-- GitHub: "@Avyaagarwal" (https://github.com/Avyaagarwal)
-- LinkedIn: "Avya Agarwal" (https://www.linkedin.com/in/avya-agarwal-9b0660280/)
+- GitHub: [@Avyaagarwal](https://github.com/Avyaagarwal)
+- LinkedIn: [Avya Agarwal](https://www.linkedin.com/in/avya-agarwal-9b0660280/)
 
 ---
 
