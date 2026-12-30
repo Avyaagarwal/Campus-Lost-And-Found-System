@@ -41,10 +41,10 @@ This project was developed as part of my journey in learning Python programming 
 
 📂 Project Structure
 
-campus-lost-and-found-system/
-│
-├── .gitignore
-├── Main.py
+campus-lost-and-found-system/<br>
+│<br>
+├── .gitignore<br>
+├── Main.py<br>
 └── README.md
 
 ▶️ How to Run the Project
